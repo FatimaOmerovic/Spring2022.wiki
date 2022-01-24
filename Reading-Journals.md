@@ -9,6 +9,8 @@ A unit of data called **word**, is a bit length. The CPU can only process it in 
 
 
 ???Positional notation is where a numbers value is based depending on where other digits are positioned. 
+
+
 References:
 
 https://www.youtube.com/watch?v=LpuPe81bc2w
