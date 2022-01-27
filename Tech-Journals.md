@@ -1,5 +1,5 @@
 ## Connecting to Skiff remotely (1/20/2022)
-- In today's lab, we reset our passwords to cyber and then proceeded to log into VM using the computer in Skiff we were assigned to. 
+- In today's lab we reset our passwords to cyber and then proceeded to log into VM using the computer in Skiff we were assigned to. 
 - Useful commands were, "ping" to find the IP address of the computer we were supposed to be using
 - VM = Virtual Machine
 - I ran into a big problem figuring out how to log into my VM, I reset my password twice, but it was just my mistake of using the wrong / \. It is "\" !!
@@ -8,3 +8,6 @@
 - In today's lab we logged back into the Skiff computers and then created our own. We copied the a file from the X: drive and and put it into our C: drive on the Skiff VM. Opened that folder and basically made ourselves our machine. 
 - Useful things to remember are using the VM's task bar and NOT my PC's taskbar
 
+## Data Types & Representation (1/27/2022)
+- In today's lab we used a website called HexEd.it. On the website, we opened files we made (with text written on it) such as .pdfs, .txts & Docx. We looked at the data types for each and analyzed why that was. I also found out that images can be translated to hexadecimal and it shows us what program was used if there was one. 
+- Some trouble I had was figuring out why the data would gray out as we changed the text searched for. 
