@@ -14,8 +14,8 @@ A unit of data called **word**, is a bit length. The CPU can only process it in 
 ## Processors
 - Special motherboard chip which determines the power of the computer.
 - CPU is abbreviated for "central processing unit"
-- executes instructions, calculations and coordinated input/output operations
-- measured in gigahertz (GHz)
+- Executes instructions, calculations and coordinated input/output operations
+- Measured in gigahertz (GHz)
 - Hertz = cycles per second (1H = 1s)
 - Determine the speed of a processor by looking at the model number on the chip
 - Bus speed = Data being delivered when a bus on the motherboard is being used
