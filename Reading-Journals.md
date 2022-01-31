@@ -11,13 +11,6 @@ A unit of data called **word**, is a bit length. The CPU can only process it in 
 
 ???Positional notation is where a numbers value is based depending on where other digits are positioned. 
 
-
-**References:**
-https://www.youtube.com/watch?v=LpuPe81bc2w
-https://medium.com/coderscorner/number-systems-decimal-binary-octal-and-hexadecimal-5e567e55ab28
-https://medium.com/coderscorner/hexadecimal-notation-c696eb32328a
-https://medium.com/coderscorner/signed-and-unsigned-numbers-c8cdc54bff87
-
 ## Processors
 - Special motherboard chip which determines the power of the computer.
 - CPU is abbreviated for "central processing unit"
