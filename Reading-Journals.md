@@ -18,4 +18,5 @@ A unit of data called **word**, is a bit length. The CPU can only process it in 
 - measured in gigahertz (GHz)
 - Hertz = cycles per second (1H = 1s)
 - Determine the speed of a processor by looking at the model number on the chip
-- Front side bus (FSB) = 
+- Bus speed = Data being delivered when a bus on the motherboard is being used
+- CPU throttling = by reducing clock frequency, you reduce the power consumption and heat
