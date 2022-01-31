@@ -19,3 +19,10 @@ https://medium.com/coderscorner/hexadecimal-notation-c696eb32328a
 https://medium.com/coderscorner/signed-and-unsigned-numbers-c8cdc54bff87
 
 ## Processors
+- Special motherboard chip which determines the power of the computer.
+- CPU is abbreviated for "central processing unit"
+- executes instructions, calculations and coordinated input/output operations
+- measured in gigahertz (GHz)
+- Hertz = cycles per second (1H = 1s)
+- Determine the speed of a processor by looking at the model number on the chip
+- Front side bus (FSB) = 
