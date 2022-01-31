@@ -12,13 +12,4 @@ A unit of data called **word**, is a bit length. The CPU can only process it in 
 ???Positional notation is where the value of a number is based depending on where other digits are positioned. 
 
 ## Processors
-- Special motherboard chip determines the power of the computer.
-- CPU is abbreviated for "central processing unit"
-- Executes instructions, calculations, and coordinates input/output operations
-- Measured in gigahertz (GHz)
-- Hertz = cycles per second (1H = 1s)
-- Determine the speed of a processor by looking at the model number on the chip
-- Bus speed = Data being delivered when a bus on the motherboard is being used
-- CPU throttling = by reducing clock frequency, you reduce the power consumption and heat
-- The arithmetic logic unit (ALU) is a special component in a processor
-- ALU does all the calculations and comparisons that a computer needs. 
+Processors are special motherboard chips that determine the power of the computer. "CPU" is abbreviated for "central processing unit." It executes instructions, calculations, and coordinates input/output operations. The speed is measured in gigahertz (GHz). Hertz are equivalent to cycles per second. To determine the speed of your processor, look at the model number on the chip. Bus speed is data being delivered when a certain bus on the motherboard is being used. CPU throttling is when you reduce the clock frequency and it reduces the power consumption and heat. The arithmetic logic unit (ALU) is a special component in a processor. ALU does all the calculations and comparisons that a computer needs. 
