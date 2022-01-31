@@ -9,14 +9,16 @@ To store and process information, computers use **binary digits**. The values us
 A unit of data called **word**, is a bit length. The CPU can only process it in one go. The right is considered the least significant bit, while the left is the most significant. **Zero extension** is filling 16 bits with 0's, if you're going to a 32-bit number.
 
 
-???Positional notation is where a numbers value is based depending on where other digits are positioned. 
+???Positional notation is where the value of a number is based depending on where other digits are positioned. 
 
 ## Processors
-- Special motherboard chip which determines the power of the computer.
+- Special motherboard chip determines the power of the computer.
 - CPU is abbreviated for "central processing unit"
-- Executes instructions, calculations and coordinated input/output operations
+- Executes instructions, calculations, and coordinates input/output operations
 - Measured in gigahertz (GHz)
 - Hertz = cycles per second (1H = 1s)
 - Determine the speed of a processor by looking at the model number on the chip
 - Bus speed = Data being delivered when a bus on the motherboard is being used
 - CPU throttling = by reducing clock frequency, you reduce the power consumption and heat
+- The arithmetic logic unit (ALU) is a special component in a processor
+- ALU does all the calculations and comparisons that a computer needs. 
