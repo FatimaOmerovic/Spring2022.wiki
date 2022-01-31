@@ -1,3 +1,4 @@
+## Number Systems
 ???A system of counting uses different combinations or letters or numbers called base or "radix" to represent numbers. Zero is a place-holding value.
 
 
@@ -17,3 +18,5 @@ https://www.youtube.com/watch?v=LpuPe81bc2w
 https://medium.com/coderscorner/number-systems-decimal-binary-octal-and-hexadecimal-5e567e55ab28
 https://medium.com/coderscorner/hexadecimal-notation-c696eb32328a
 https://medium.com/coderscorner/signed-and-unsigned-numbers-c8cdc54bff87
+
+## Processors
