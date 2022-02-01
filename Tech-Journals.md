@@ -11,3 +11,6 @@
 ## Data Types & Representation (1/27/2022)
 - In today's lab we used a website called HexEd.it. On the website, we opened files we made (with text written on it) such as .pdfs, .txts & Docx. We looked at the data types for each and analyzed why that was. I also found out that images can be translated to hexadecimal and it shows us what program was used if there was one. 
 - Some trouble I had was figuring out why the data would gray out as we changed the text searched for. 
+
+## Processor Lab (1/31/2022)
+- In today's lab we used a simulation called CPU simulator. We made and gave instructions and ran the simulation to see if the processor would be successful. I had trouble with #6 which wanted us to add slot 0 and 01 and make it come out to slot 02. We had to add storage and then add it up. This lab was challenging, but refreshing when the simulation ran successfully.
