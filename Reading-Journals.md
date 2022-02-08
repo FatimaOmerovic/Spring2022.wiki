@@ -20,3 +20,6 @@ Processors are special motherboard chips that determine the power of the compute
 
 - Normally, I would close or delete a program if my PC cannot handle it, but I would delete any garbage on my computer beforehand to clear space up. If that doesn't work which in most cases it doesn't, increasing the memory and the power of the PC will help significantly.
 
+"Based on the number of applications you typically run and the amount of physical RAM on your system, do you think your personal computer should use a larger or smaller page file?"
+
+- I run at LEAST 4 programs at a time on my computer. I have 32gb of RAM. My personal computer doesn't really need a page file because of the amount of RAM I have. 
