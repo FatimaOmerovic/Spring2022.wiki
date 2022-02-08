@@ -13,3 +13,10 @@ A unit of data called **word**, is a bit length. The CPU can only process it in 
 
 ## Processors
 Processors are special motherboard chips that determine the power of the computer. "CPU" is abbreviated for "central processing unit." It executes instructions, calculations, and coordinates input/output operations. The speed is measured in gigahertz (GHz). Hertz are equivalent to cycles per second. To determine the speed of your processor, look at the model number on the chip. Bus speed is data being delivered when a certain bus on the motherboard is being used. CPU throttling is when you reduce the clock frequency and it reduces the power consumption and heat. The arithmetic logic unit (ALU) is a special component in a processor. ALU does all the calculations and comparisons that a computer needs. 
+
+## Week 3
+
+"Have you ever had issues with a program using excessive amounts of memory or disk space and slowing down your computer? If so, how did you identify and solve the problem?"
+
+- Normally, I would close or delete a program if my PC cannot handle it, but I would delete any garbage on my computer beforehand to clear space up. If that doesn't work which in most cases it doesn't, increasing the memory and the power of the PC will help significantly.
+
