@@ -14,3 +14,9 @@
 
 ## Processor Lab (1/31/2022)
 - In today's lab we used a simulation called CPU simulator. We made and gave instructions and ran the simulation to see if the processor would be successful. I had trouble with #6 which wanted us to add slot 0 and 01 and make it come out to slot 02. We had to add storage and then add it up. This lab was challenging, but refreshing when the simulation ran successfully.
+
+## CPU Lab
+
+## CPU & Motherboard Lab
+
+## Process Monitor Lab
