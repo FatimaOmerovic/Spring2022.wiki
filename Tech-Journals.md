@@ -21,6 +21,7 @@
 - In today's lab we researched a few CPU's. We looked at their clock speed, cache size, storage etc. We then researched our own device other than a desktop CPU and I found it challenging to find the cache size. 
 
 ## Process Monitor Lab
+- Seeing the process tree's for the different programs was very interesting to me. We used VM's to look at the threads of different programs. The first one was Alarm Clock and then it was MSedge. I went onto Twitch, a streaming platform, to see if it uses more CPU. It did. 
 
 ## RAID Lab
 - In today's lab, we played around with storage and RAID. We had different tasks to change the RAID, TB size etc. It was a bit confusing at first but after playing around with the calculator I got it.
