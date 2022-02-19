@@ -24,4 +24,4 @@
 - Seeing the process tree's for the different programs was very interesting to me. We used VM's to look at the threads of different programs. The first one was Alarm Clock and then it was MSedge. I went onto Twitch, a streaming platform, to see if it uses more CPU. It did. 
 
 ## RAID Lab
-- In today's lab, we played around with storage and RAID. We had different tasks to change the RAID, TB size etc. It was a bit confusing at first but after playing around with the calculator I got it.
+- In today's lab, we played around with storage/RAID. We had different tasks to change the RAID, TB size etc. It was a bit confusing at first but after playing around with the calculator I got it.
