@@ -18,6 +18,7 @@
 ## CPU Lab
 
 ## CPU & Motherboard Lab
+- In today's lab we researched a few CPU's. We looked at their clock speed, cache size, storage etc. We then researched our own device other than a desktop CPU and I found it challenging to find the cache size. 
 
 ## Process Monitor Lab
 
