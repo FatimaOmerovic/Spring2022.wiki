@@ -23,3 +23,17 @@ Processors are special motherboard chips that determine the power of the compute
 "Based on the number of applications you typically run and the amount of physical RAM on your system, do you think your personal computer should use a larger or smaller page file?"
 
 - I run at LEAST 4 programs at a time on my computer. I have 32gb of RAM. My personal computer doesn't really need a page file because of the amount of RAM I have. 
+
+## Computer Design & Troubleshooting
+
+- Computer-aided design (CAD) & Computer-aided manufacturing (CAM) create things and are used by engineers/design engineers. They need GOOD graphics and components for their work.
+
+- Audio/video editing manipulates sounds or the video which requires a lot of HD space and RAM. 
+
+- Thin client workstation is a connection that runs applications from a server. Less expensive than a normal workstation and storage is cloud-based. The requirements for the workstation are bare minimum. 
+
+- A home theater PC (HTPC) suited more for a theater than a computer. HTPC has output video suited for a tv. 
+
+- Home servers store data and function as a web server or file server. There is many more functions to home servers such as control media streaming, accessible away from home, and controlling devices. 
+
+- Power supply is about size, wattage, voltage levels, power efficiency and amount of connectors. 
