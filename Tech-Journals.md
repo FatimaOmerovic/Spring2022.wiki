@@ -25,3 +25,6 @@
 
 ## RAID Lab
 - In today's lab, we played around with storage/RAID. We had different tasks to change the RAID, TB size etc. It was a bit confusing at first but after playing around with the calculator I got it.
+
+## Partition Lab (2/24/2022)
+- In today's lab, we used Disk Management and task manager. I learned new commands "diskpart" "list disk" "list volume" "select disk _". We used the VM and opened CMD to use those commands. to This lab was very straight forward and didnt have any trouble.
