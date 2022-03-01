@@ -28,3 +28,6 @@
 
 ## Partition Lab (2/24/2022)
 - In today's lab, we used Disk Management and task manager. I learned new commands "diskpart" "list disk" "list volume" "select disk _". We used the VM and opened CMD to use those commands. to This lab was very straight forward and didnt have any trouble.
+
+## Hardware Compatibility Lab (2/28/2022)
+- In today's lab, we shopped around for PC components. Finding PC components that fit together was a bit challenging, but eventually you get the hang of where you're supposed to check for the correct specs and proper fit. I found this lab VERY straight forward and feel like my knowledge on PC specs has grown.
