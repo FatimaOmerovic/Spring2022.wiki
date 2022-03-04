@@ -31,3 +31,6 @@
 
 ## Hardware Compatibility Lab (2/28/2022)
 - In today's lab, we shopped around for PC components. Finding PC components that fit together was a bit challenging, but eventually you get the hang of where you're supposed to check for the correct specs and proper fit. I found this lab VERY straight forward and feel like my knowledge on PC specs has grown.
+
+## Picking Parts Lab (3/3/2022)
+- In today's lab, we had requirements to pick PC parts and make systems based on requirements. I chose Elden Ring for my game and instead of doing the required specs, I did the max specs I could think of. The only difficulty I had with this lab was understanding a few steps or what the question was asking of me. I had fun doing the lab and would want to build a PC on my own (fully by myself) sometime.
