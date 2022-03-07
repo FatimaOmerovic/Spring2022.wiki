@@ -34,3 +34,9 @@
 
 ## Picking Parts Lab (3/3/2022)
 - In today's lab, we had requirements to pick PC parts and make systems based on requirements. I chose Elden Ring for my game and instead of doing the required specs, I did the max specs I could think of. The only difficulty I had with this lab was understanding a few steps or what the question was asking of me. I had fun doing the lab and would want to build a PC on my own (fully by myself) sometime.
+
+## System Administrative Lab #1 (3/7/2022)
+- In today's lab, we looked at different things in CMD prompt and learned new commands. We looked at our disk utility in a whole new way in CMD prompt and saw how many files, directories, size and size on the disk there was. Malware can set itself to autorun on the start of your PC, which is an interesting fact I learned today. 
+- psinfo
+- pslist
+- du "c:\Program Files\*"
