@@ -37,6 +37,6 @@
 
 ## System Administrative Lab #1 (3/7/2022)
 - In today's lab, we looked at different things in CMD prompt and learned new commands. We looked at our disk utility in a whole new way in CMD prompt and saw how many files, directories, size and size on the disk there was. Malware can set itself to autorun on the start of your PC, which is an interesting fact I learned today. 
-- psinfo
-- pslist
+- psinfo includes: installation type, kernel build, registered owner and org, number of processors, memory and install date
+- pslist is current processes running in memory.
 - du "c:\Program Files\*"
