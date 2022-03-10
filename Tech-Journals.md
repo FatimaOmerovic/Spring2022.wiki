@@ -40,3 +40,6 @@
 - psinfo includes: installation type, kernel build, registered owner and org, number of processors, memory and install date
 - pslist is current processes running in memory.
 - du "c:\Program Files\*"
+
+## Event Viewer & Task Scheduler Lab (3/10/2022)
+- In today's lab we used the VM. We used applications called Event Viewer and Task Scheduler. On task scheduler we made it so we could launch an application at a certain time and see it in the programs running. In event viewer we saw errors in events.
